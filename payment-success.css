@@ -1,0 +1,252 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #f7f9fc;
+    color: #333;
+}
+
+/* Header Styles */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    background-color: #fff;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    flex-wrap: wrap;
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 2rem;
+    font-weight: 700;
+    color: #ff4b5c;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    text-decoration: none;
+    font-weight: 600;
+    color: #555;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #ff4b5c;
+}
+
+.header-buttons {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.btn-search,
+.btn-account,
+.btn-signout {
+    background: none;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+}
+
+.btn-search img,
+.btn-account img,
+.btn-signout img {
+    width: 30px;
+    height: 30px;
+    transition: transform 0.3s;
+}
+
+.btn-search:hover img,
+.btn-account:hover img,
+.btn-signout:hover img {
+    transform: scale(1.1);
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(135deg, #f7f9fc, #ffffff);
+    color: #333;
+    transition: background 0.3s ease;
+}
+
+/* Header Styles */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    background-color: #fff;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    flex-wrap: wrap;
+    border-bottom: 2px solid #f1f1f1;
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 2rem;
+    font-weight: 700;
+    color: #ff4b5c;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1);
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    text-decoration: none;
+    font-weight: 600;
+    color: #555;
+    transition: color 0.3s, transform 0.2s;
+}
+
+nav a:hover {
+    color: #ff4b5c;
+    transform: translateY(-3px);
+}
+
+.header-buttons {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.btn-search,
+.btn-account,
+.btn-signout {
+    background: none;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    transition: transform 0.3s ease;
+}
+
+.btn-search img,
+.btn-account img,
+.btn-signout img {
+    width: 30px;
+    height: 30px;
+    transition: transform 0.3s ease;
+}
+
+.btn-search:hover img,
+.btn-account:hover img,
+.btn-signout:hover img {
+    transform: scale(1.1);
+}
+
+/* Main Content */
+main {
+    max-width: 650px;
+    margin: 40px auto;
+    padding: 30px;
+    background: #ffffff;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    border-radius: 15px;
+    animation: fadeIn 1s ease-in-out;
+}
+
+.success-container {
+    text-align: center;
+    animation: fadeIn 1s ease-in-out;
+}
+
+h1 {
+    font-family: 'Playfair Display', serif;
+    color: #ff4b5c;
+    margin-bottom: 20px;
+    font-size: 2rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+p {
+    margin: 10px 0;
+    font-size: 1rem;
+    color: #444;
+}
+
+.details {
+    background: #f8f9fa;
+    padding: 20px;
+    border-radius: 8px;
+    margin-top: 20px;
+    text-align: left;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.details p {
+    margin: 5px 0;
+    font-size: 1rem;
+    font-weight: 500;
+    color: #333;
+}
+
+.details p strong {
+    color: #ff4b5c;
+}
+
+.back-button {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 12px 25px;
+    background-color: #ff4b5c;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: bold;
+    transition: background-color 0.3s ease, transform 0.2s ease, box-shadow 0.3s ease;
+}
+
+.back-button:hover {
+    background-color: #f88d97;
+    transform: translateY(-3px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #fff;
+    color: #777;
+    font-size: 0.9rem;
+    border-top: 2px solid #f1f1f1;
+}
+
+footer a {
+    color: #ff4b5c;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+footer a:hover {
+    color: #e04351;
+}
+
+/* Fade-in animation */
+@keyframes fadeIn {
+    0% {
+        opacity: 0;
+    }
+    100% {
+        opacity: 1;
+    }
+}

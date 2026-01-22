@@ -1,0 +1,379 @@
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background: #fffdfd;
+    color: #333;
+}
+
+/* Header Styles */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    background-color: #fff;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    flex-wrap: wrap;
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 2rem;
+    font-weight: 700;
+    color: #ff4b5c;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    text-decoration: none;
+    font-weight: 600;
+    color: #555;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #ff4b5c;
+}
+
+.header-buttons {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.btn-search,
+.btn-account,
+.btn-signout {
+    background: none;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+}
+
+.btn-search img,
+.btn-account img,
+.btn-signout img {
+    width: 30px;
+    height: 30px;
+    transition: transform 0.3s;
+}
+
+.btn-search:hover img,
+.btn-account:hover img,
+.btn-signout:hover img {
+    transform: scale(1.1);
+}
+
+/* Account Section */
+.account-container {
+    padding: 40px;
+    max-width: 800px;
+    margin: 50px auto;
+    background-color: #fff;
+    border: 1px solid #eee;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.account-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 2rem;
+    margin-bottom: 20px;
+    color: #333;
+    text-align: center;
+}
+
+.account-details {
+    margin-bottom: 30px;
+}
+
+.account-details p {
+    font-size: 1rem;
+    margin-bottom: 10px;
+    color: #555;
+}
+
+.account-details span {
+    font-weight: bold;
+    color: #333;
+}
+
+.section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+    color: #333;
+}
+
+/* Rental History Section Styles */
+.order-history {
+    background: linear-gradient(to bottom right, #fffdfd, #ffe4e6);
+    padding: 20px;
+    border-radius: 10px;
+    border: 1px solid #eee;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.8rem;
+    text-align: center;
+    margin-bottom: 15px;
+    color: #ff4b5c;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.order-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.order-list li {
+    background-color: #fff;
+    border: 1px solid #ffccd2;
+    padding: 15px 20px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    transition: box-shadow 0.3s, transform 0.2s;
+}
+
+.order-list li:hover {
+    box-shadow: 0 6px 15px rgba(255, 75, 92, 0.2);
+    transform: translateY(-5px);
+}
+
+.order-list li span {
+    font-weight: bold;
+    color: #ff4b5c;
+    font-size: 1rem;
+    display: block;
+    margin-bottom: 5px;
+}
+
+.order-list li a {
+    font-size: 0.95rem;
+    color: #333;
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.3s;
+}
+
+.order-list li a:hover {
+    color: #ff4b5c;
+}
+
+.order-list li .rental-period {
+    font-size: 0.9rem;
+    color: #555;
+    margin-top: 5px;
+}
+
+
+.account-options button {
+    background-color: #ff4b5c;
+    color: #fff;
+    border: none;
+    padding: 10px 15px;
+    margin: 5px 0;
+    border-radius: 5px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    width: 100%;
+}
+
+.account-options button:hover {
+    background-color: #e04351;
+}
+
+/* Popup modal styling */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.4);
+}
+
+.modal-content {
+    background-color: #fff;
+    margin: 15% auto;
+    padding: 20px;
+    border-radius: 10px;
+    width: 80%;
+    max-width: 500px;
+}
+
+.modal-content input {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+.modal-content button {
+    background-color: #ff4b5c;
+    color: #fff;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.modal-content button:hover {
+    background-color: #e04351;
+}
+
+/* Success/Error Message Styling */
+.alert {
+    width: 80%;
+    max-width: 500px;
+    margin: 20px auto;
+    padding: 15px;
+    text-align: center;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+.alert.success {
+    background-color: #d4edda; /* Light green background */
+    color: #155724; /* Dark green text */
+    border: 1px solid #c3e6cb; /* Green border */
+}
+
+.alert.error {
+    background-color: #f8d7da; /* Light red background */
+    color: #721c24; /* Dark red text */
+    border: 1px solid #f5c6cb; /* Red border */
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #fff;
+    color: #777;
+    font-size: 0.9rem;
+}
+
+footer a {
+    color: #ff4b5c;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+footer a:hover {
+    color: #e04351;
+}
+
+/* -------------------------- */
+/* 🌐 RESPONSIVE DESIGN STYLES */
+/* -------------------------- */
+
+/* Tablets (768px and below) */
+@media (max-width: 768px) {
+    header {
+        padding: 20px 15px;
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .logo {
+        font-size: 1.8rem;
+    }
+
+    nav ul {
+        flex-direction: column;
+        gap: 20px;
+        margin-top: 15px;
+    }
+
+    .account-container {
+        padding: 30px 20px;
+        margin: 20px;
+    }
+
+    .account-title {
+        font-size: 1.8rem;
+    }
+
+    .section-title {
+        font-size: 1.3rem;
+    }
+
+    .order-list li {
+        font-size: 0.9rem;
+        padding: 12px;
+    }
+
+    .account-options button {
+        padding: 10px 15px;
+        width: auto;
+    }
+
+    footer {
+        padding: 15px 20px;
+    }
+}
+
+/* Mobile Devices (480px and below) */
+@media (max-width: 480px) {
+    header {
+        padding: 15px 10px;
+    }
+
+    .logo {
+        font-size: 1.6rem;
+    }
+
+    nav ul {
+        flex-direction: column;
+        gap: 15px;
+        margin-top: 10px;
+    }
+
+    .account-container {
+        padding: 20px 10px;
+    }
+
+    .account-title {
+        font-size: 1.5rem;
+    }
+
+    .section-title {
+        font-size: 1.2rem;
+    }
+
+    .order-list li {
+        font-size: 0.8rem;
+        padding: 10px;
+    }
+
+    .account-options button {
+        padding: 10px;
+        width: 100%;
+    }
+
+    footer {
+        padding: 10px 15px;
+        font-size: 0.8rem;
+    }
+}
